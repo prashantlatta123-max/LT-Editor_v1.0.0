@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Sharp Golden Triangle -->
+    <path
+        android:fillColor="#F5C518"
+        android:pathData="M54,20 L86,78 L22,78 Z" />
+    <!-- Inner Dark Cutout Triangle -->
+    <path
+        android:fillColor="#111116"
+        android:pathData="M54,32 L76,72 L32,72 Z" />
+    <!-- Inner Prism Accent Triangle (White + Light Beam) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,44 L66,66 L42,66 Z" />
+    <!-- Subtle Prism Diagonal Highlight -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M54,44 L66,66 L54,66 Z" />
+</vector>
